@@ -1,0 +1,51 @@
+body{
+    font-family: verdana;
+    background-color:rgb(87, 87, 253);
+    color:white;
+    width: 50%;
+    margin:auto;
+
+}
+#guessinggame{
+    text-align: center;
+    background-color: hsl(240, 60%, 77%);
+    padding:25px;
+    margin-top:20px;
+    border-radius: 15px;
+    
+}
+#input{
+    font-size:20px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+#startbtn{
+    background-color: hsl(0, 100%, 50%);
+    color:white;
+    padding:10px 15px;
+    font-size:20px;
+    font-weight: bold;
+    cursor:pointer;
+    transition: background-color 0.25s;
+}
+#btn:hover{
+    background-color: hsl(0, 100%, 70%);
+}
+#btn:active{
+    background-color: hsl(0, 100%, 80%);
+}
+#resetbtn{
+    background-color: hsl(0, 100%, 50%);
+    color:white;
+    padding:10px 15px;
+    font-size:20px;
+    font-weight: bold;
+    cursor:pointer;
+    transition: background-color 0.25s;
+}
+#resetbtn:hover{
+    background-color: hsl(0, 100%, 70%);
+}
+#resetbtn:active{
+    background-color: hsl(0, 100%, 80%);
+}
